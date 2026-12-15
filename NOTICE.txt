@@ -1,0 +1,166 @@
+© 2026 《极限山地自行车：极速俯冲》。保留所有权利。此处仅提供浏览器试玩发行包。第三方组件与素材保留各自的许可和署名。
+
+NOTICE.txt
+极限山地自行车：极速俯冲 · 浏览器版
+运行时采用 Three.js 0.180.0，许可与署名见 three-LICENSE.txt。
+模型的分级网格由 meshoptimizer 1.3.0 离线处理，许可见 meshoptimizer-LICENSE.txt。
+场地、路线、车组和动作音源来自本项目的红隼岭和雾涧原始制作用料。
+FluxDSP 由本项目 SpokeDSP.inl 与 RainSound.inl 编译成 WebAssembly。
+地表、树根、岩石及植被包含 Poly Haven 的 CC0 扫描素材。清单见 assets.tsv。
+三维场景着色器为本项目的 Web 实现。第三方组件的许可仅涵盖对应部分。
+
+
+three-LICENSE.txt
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+meshoptimizer-LICENSE.txt
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+assets.tsv
+File	By	License	Source	SHA256
+dirt	Rob Tuytel	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_diff_2k.jpg	57a87dae26769677578ab53b8829fe9b1e4dfec1ae1726f2942ce99fc73f400b
+dirt	Rob Tuytel	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_nor_gl_2k.jpg	4d9ea1c9321618dbde7bdb2287fae85b646e4bd7b27c294a3475096d30b33880
+forest	Rob Tuytel, Rico Cilliers	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_diff_1k.jpg	50a4dda30875020c64385261aa7e00e2155b592302fa6794165f58fae73cbd2c
+forest	Rob Tuytel, Rico Cilliers	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_nor_gl_1k.jpg	9c3a0200e02ce40edffbbf9f5f623ef08ea9b1b7812b556182ec978f88887151
+cliff	Dario Barresi, Dimitrios Savva	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_boulder_cracked/rock_boulder_cracked_diff_2k.jpg	d7010ebf5157dc707f4bb555c74f589e1b794a308c186f6de2271f3ad0ff0da4
+cliff	Dario Barresi, Dimitrios Savva	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_boulder_cracked/rock_boulder_cracked_nor_gl_2k.jpg	03a9815ebb58cc9ab5a59ab333f1bc50fa2539571aa6868bfb30d76b21601b30
+bark	Dimitrios Savva	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_diff_1k.jpg	89ddfbff0388d30caff902ba600cdf75eb1e651ca71ece6594b5a9b27abb47ab
+bark	Dimitrios Savva	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_nor_gl_1k.jpg	666e5f175a010f12577687dd8029125bff99110e6a97958afb295b34266437db
+deck	Rob Tuytel	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_05/brown_planks_05_diff_1k.jpg	2638ddb4b4ea9c3e7835a81cec9d2b41df30187aed6cf0cddee2e5042a39724a
+deck	Rob Tuytel	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_05/brown_planks_05_nor_gl_1k.jpg	e03e5caae3ac7e950bb639df83f9983a4e510cab695a9c93049536b98ad1b9f7
+gravel	Amal Kumar	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_diff_1k.jpg	bccbb077a825bdd0eb6f607939578a6ee549822824278fb3a828f6eed3d05d45
+gravel	Amal Kumar	CC0	https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_nor_gl_1k.jpg	0920996cab9f2d62a2eb73a3589804527aa0273c4ca61b9f526ce4cba37edebc
+twig	Rob Tuytel, Rico Cilliers	CC0	https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fir_tree_01/fir_tree_01_twig_diff_2k.jpg	5504646d484a08649a9cd14402860063e69fd10072238f5afe72214e6bf478be
+twig	Rob Tuytel, Rico Cilliers	CC0	https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fir_tree_01/fir_tree_01_twig_alpha_2k.jpg	69c1a0ab17e57ef3b74913ba883b853e1c7a9409a9a43743cce1dd756a7adfee
+fern	Rob Tuytel, Rico Cilliers	CC0	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_diff_1k.jpg	a828a6e7b4c01c826911e2eac4b3afc7457dab7b3b392a31c681ed88b7d50029
+fern	Rob Tuytel, Rico Cilliers	CC0	https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fern_02/fern_02_alpha_1k.jpg	4d8c4d57373651e500f1a3b2071cd59d2d9cc031bc30ff73bc8a5d2b2c91571a
+sky	Greg Zaal, Jarod Guest	CC0	https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rocky_ridge_puresky_2k.hdr	2d63359faefb2b20db02b8f03bd9642194dc777fa481ce12e8fd26cd41bb7b40
+OFL.txt	Adobe	SIL OFL 1.1	https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/OFL.txt	1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9
+NotoSansSC.ttf	Adobe	SIL OFL 1.1	https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf	a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da
+
+dual-credits.txt
+Material source - forest shelf and wet rock integration
+Moss 002 / ambientCG (CC0) https://ambientcg.com/view?id=Moss002
+Albedo and tangent normal transcodes by tools/land-cushion.mjs. No external URL is fetched by the game.
+
+
+forest-credits.txt
+Forest textures and lighting
+
+Poly Haven CC0 assets, source files obtained from dl.polyhaven.org. https://polyhaven.com/license
+- Japanese Camphor Bark, Charlotte Baglioni. https://polyhaven.com/a/japanese_camphor_bark. 1.8 m square at 1K. Diffuse, AO, normal OpenGL, roughness.
+- Pine Bark, Dimitrios Savva. https://polyhaven.com/a/pine_bark. 2 m square at 1K. Diffuse, AO, normal OpenGL, roughness.
+  Both barks are used as metric projected textures. Ambient occlusion is baked into diffuse. Normal XY and roughness are packed in RGB, in linear data space.
+- Jacaranda Tree, Rico Cilliers with guidance from Rob Tuytel. https://polyhaven.com/a/jacaranda_tree. 1K leaves atlas with opacity and OpenGL normals. Individual fronds 0.18 to 0.83 m, varied to match the game terrain. Model textures have no tiling span.
+- Tree Small 02, Rico Cilliers. https://polyhaven.com/a/tree_small_02. 1K leaf diffuse and OpenGL normal maps. Individual leaves sampled as 4–16 cm meshed shoots. CC0.
+- Fern 02, scanning by Rob Tuytel and modeling by Rico Cilliers. https://polyhaven.com/a/fern_02. 1K OpenGL normals matching the in-game diffuse and alpha atlas. Fronds approximately 0.16 to 0.7 m.
+
+The relief derivative and anchored flutter terms in wind.js adapt norio's tokyo-platform src/patina.ts. MIT, (c) 2026 norio. See bundled license. https://github.com/norio/tokyo-platform/tree/7108fac20b84eff79ce883fa3d9161f4b738f5e5
+The cuticle normal texture comes from the project's original Rain map.
+
+
+ground-credits.txt
+Terrain scans used for local rendering
+All following assets are CC0 1.0. https://docs.ambientcg.com/license/ and https://polyhaven.com/license
+Ground048 by ambientCG (Lennart Demes) https://ambientcg.com/view?id=Ground048   1.40 m x 1.40 m, ground-loam, base color / ambient occlusion / roughness / NormalGL / displacement
+Forest Floor by eye-candy.xyz https://polyhaven.com/a/forest_floor   2.14 m x 2.14 m, ground-litter, diffuse / roughness / nor_gl / displacement
+Gravel Stones by Amal Kumar https://polyhaven.com/a/gravel_stones   2.00 m x 2.00 m, ground-grit, diffuse / AO / roughness / nor_gl / displacement
+Rock Face 03 by Dario Barresi and Rico Cilliers https://polyhaven.com/a/rock_face_03   2.70 m x 2.70 m, ground-talus, diffuse / roughness / nor_gl / displacement
+Aerial Rocks 04 by Rob Tuytel https://polyhaven.com/a/aerial_rocks_04   80 m x 80 m, ground-highland, diffuse / nor_gl
+The offline atlas conversion uses sRGB albedo with linear roughness in alpha, tangent normal XY and linear height in B. Highland uses RGB diffuse and RGB normal. AO is attenuated and folded into albedo on loam and gravel.
+Forest Floor diffuse and Gravel Stones diffuse, normal and AO are sourced from the texture-sources directory of norio/tokyo-platform at 7108fac20b84eff79ce883fa3d9161f4b738f5e5. Metric surface mapping and channel packing adapted from https://github.com/norio/tokyo-platform .
+
+
+light-credits.txt
+Real-time lighting and optics. Based on norio/tokyo-platform MIT, 7108fac20b84eff79ce883fa3d9161f4b738f5e5
+https://github.com/norio/tokyo-platform/tree/7108fac20b84eff79ce883fa3d9161f4b738f5e5
+Adapted daylight.ts panorama alignment, scripts/bake.ts cosine integration, materials.ts six directional irradiance lobes, optics.ts depth-weighted shaft reconstruction and film shoulder to GLSL/WebGL 2. Outdoor volume derived from local track geometry, not station data.
+HDR sky lighting, CC0, from the source archive. Greg Zaal and Jarod Guest / Poly Haven, spherical 360 degrees. Resampled to logarithmic RGB for display sky and prefiltered specular.
+https://polyhaven.com/a/qwantani_sunrise_puresky
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/license
+Lighting reference: https://developers.openai.com/blog/building-afterlight-with-astra
+Second lighting pass. Half-float sky dome with the lower Kloofendal cumulus blended into the Qwantani solar elevation and the environment cube. The terrain normal and height response uses the original Poly Haven channels listed in ground-credits.txt. Depth comparisons, visible solar scatter and short shutter integration derived from the above norio snapshot, src/illumination.ts and src/optics.ts. Custom WebGL2 sun blocker filtering, local receiver brightness and camera-relative reconstruction. No external imagery fetched at runtime.
+
+
+norio-LICENSE.txt
+MIT License
+
+Copyright (c) 2026 norio
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+river-credits.txt
+Water rendering in 雾涧
+Water ray intersections, periodic caustic transfer and shallow-water reflectance adapted from src/water.ts and src/ripples.ts of norio/tokyo-platform (MIT, (c) 2026 norio). https://github.com/norio/tokyo-platform/tree/7108fac20b84eff79ce883fa3d9161f4b738f5e5
+Poly Haven, CC0 1.0, https://polyhaven.com/license
+• Mossy Rock by Rob Tuytel, https://polyhaven.com/a/mossy_rock (3 m × 3 m). river-ledge.webp = diffuse × softened AO (sRGB), river-ledgen.webp = OpenGL normal XY / roughness (linear). Packed from 2K JPEG.
+• Gravel Stones by Amal Kumar, https://polyhaven.com/a/gravel_stones (2 m × 2 m). river-bed.webp = diffuse × softened AO (sRGB), river-bedn.webp = OpenGL normal (linear). Packed from texture-sources/rails of the above source snapshot.
+Water-specific normal and whitewater / bubble / ribbon masks are the project's own T_Rain_normal and T_Rain_masks from 08_UE5_Rain/author/expedition/build/river. Both are linear data, scaled by authored stream UVs with a reference period of 2.67 m across a ford.
+
+
+vista-credits.txt
+Mountain relief, offline survey inputs for vista-ridge.gz and vista-rain.gz
+Mapzen Terrain Tiles on AWS Open Data. United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+https://registry.opendata.aws/terrain-tiles/ | https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Public-domain U.S. elevation data, Washington North Cascades. Terrarium 13/{1340..1343}/{2827..2831} at https://s3.amazonaws.com/elevation-tiles-prod/terrarium/
+Survey elevation is transformed and combined with the game's authored ridge and gorge geometry. One height unit is 0.125 m. Derived visibility, sky access, drainage and cloud clearance masks are baked offline. This fictional landscape is not a geographic reconstruction.
